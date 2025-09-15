@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biblo • Tablo • Sehpa | Mağazam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50">
+    <!-- Üst Bar -->
+    <header class="bg-white border-b">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-black text-white grid place-items-center font-bold">M</div>
+            <h1 class="text-xl font-extrabold">OKO DESİGN</h1>
+            <nav class="ml-auto text-sm text-slate-600 flex gap-4">
+                <a href="#urunler" class="hover:text-black">Ürünler</a>
+                <a href="#hakkimizda" class="hover:text-black">Hakkımızda</a>
+                <a href="#iletisim" class="hover:text-black">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-white">
+        <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h2 class="text-3xl font-extrabold leading-tight">
+                    El yapımı <span class="underline decoration-2">biblo</span>, şık
+                    <span class="underline decoration-2">tablolar</span> ve modern
+                    <span class="underline decoration-2">sehpa</span>lar
+                </h2>
+                <p class="mt-3 text-slate-600">Evin ruhunu değiştiren parçalar. Yerli üretim, hızlı kargo.</p>
+                <a href="#urunler"
+                    class="mt-5 inline-block bg-black text-white px-5 py-3 rounded-xl font-semibold">Ürünleri Gör</a>
+            </div>
+            <div class="aspect-video bg-slate-100 rounded-2xl grid place-items-center text-slate-400">
+                Ürün görseli alanı
+            </div>
+        </div>
+    </section>
+
+    <!-- Ürün Grid -->
+    <main id="urunler" class="max-w-6xl mx-auto px-4 py-10">
+        <h3 class="text-2xl font-bold mb-5">Öne Çıkan Ürünler</h3>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
+            <!-- Ürün kartı 1 -->
+            <article class="bg-white border rounded-2xl overflow-hidden">
+                <div class="aspect-square bg-slate-100 grid place-items-center text-slate-400">Biblo</div>
+                <div class="p-4">
+                    <h4 class="font-semibold">Biblo</h4>
+                    <div class="text-slate-600 text-sm">El yapımı</div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <div class="font-bold">₺590</div>
+                        <button class="border px-3 py-1.5 rounded-lg">Sepete Ekle</button>
+                    </div>
+                </div>
+            </article>
+            <!-- Ürün kartı 2 -->
+            <article class="bg-white border rounded-2xl overflow-hidden">
+                <div class="aspect-square bg-slate-100 grid place-items-center text-slate-400">Tablo</div>
+                <div class="p-4">
+                    <h4 class="font-semibold">Kanvas Tablo — Minimal</h4>
+                    <div class="text-slate-600 text-sm">60×90 cm</div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <div class="font-bold">₺1.290</div>
+                        <button class="border px-3 py-1.5 rounded-lg">Sepete Ekle</button>
+                    </div>
+                </div>
+            </article>
+            <!-- Ürün kartı 3 -->
+            <article class="bg-white border rounded-2xl overflow-hidden">
+                <div class="aspect-square bg-slate-100 grid place-items-center text-slate-400">Sehpa</div>
+                <div class="p-4">
+                    <h4 class="font-semibold">Orta Sehpa — Akasya</h4>
+                    <div class="text-slate-600 text-sm">Mat vernik</div>
+                    <div class="mt-3 flex items-center justify-between">
+                        <div class="font-bold">₺3.450</div>
+                        <button class="border px-3 py-1.5 rounded-lg">Sepete Ekle</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="mt-6 text-slate-500 text-sm">Not: Bu sayfa iskelet halidir. Sepet ve PayTR’yi ileriki adımlarda
+            ekleyeceğiz.</p>
+    </main>
+
+    <!-- Alt bilgi -->
+    <section id="hakkimizda" class="max-w-6xl mx-auto px-4 py-8">
+        <h3 class="text-xl font-bold mb-2">Hakkımızda</h3>
+        <p class="text-slate-600">Biblo, tablo ve sehpa üreten yerli bir atölyeyiz. Özenle üretiyor, hızlı kargo ile
+            gönderiyoruz.</p>
+    </section>
+
+    <section id="iletisim" class="max-w-6xl mx-auto px-4 pb-10">
+        <h3 class="text-xl font-bold mb-2">İletişim</h3>
+        <p class="text-slate-600">WhatsApp: 05xx xxx xx xx • E-posta: info@alanadın.com</p>
+    </section>
+
+    <footer class="border-t bg-white">
+        <div class="max-w-6xl mx-auto px-4 py-6 text-sm text-slate-500">
+            © <span id="yil"></span> OKO DESİGN — Tüm hakları saklıdır.
+        </div>
+    </footer>
+
+    <script>document.getElementById('yil').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<title>Ödeme Başarılı</title>
+
+<body style="font-family:system-ui;padding:24px">
+    <h1>Teşekkürler!</h1>
+    <p>Ödemeniz başarıyla alındı. Siparişiniz işleme alındı.</p>
+    <p><a href="/">Mağazaya dön</a></p>
+</body>
+
+</html>
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<title>Ödeme Hatası</title>
+
+<body style="font-family:system-ui;padding:24px">
+    <h1>Üzgünüz</h1>
+    <p>Ödeme tamamlanamadı. Tekrar deneyebilir veya bizimle iletişime geçebilirsin.</p>
+    <p><a href="/">Mağazaya dön</a></p>
+</body>
+
+</html>
